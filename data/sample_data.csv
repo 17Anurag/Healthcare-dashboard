@@ -1,0 +1,21 @@
+patient_id,age,gender,diagnosis,admission_date,discharge_date,treatment_cost,outcome,readmitted,department
+1,45,Male,Diabetes,2023-01-05,2023-01-10,3200,Recovered,No,Endocrinology
+2,67,Female,Hypertension,2023-01-07,2023-01-12,2800,Recovered,No,Cardiology
+3,52,Male,Heart Disease,2023-01-08,2023-01-20,15000,Recovered,Yes,Cardiology
+4,34,Female,Asthma,2023-01-09,2023-01-11,1200,Recovered,No,Pulmonology
+5,78,Male,Diabetes,2023-01-10,2023-01-18,4500,Deceased,No,Endocrinology
+6,61,Female,Heart Disease,2023-01-11,2023-01-25,18000,Recovered,No,Cardiology
+7,29,Male,Asthma,2023-01-12,2023-01-14,900,Recovered,No,Pulmonology
+8,55,Female,Hypertension,2023-01-13,2023-01-17,2200,Recovered,Yes,Cardiology
+9,70,Male,Diabetes,2023-01-14,2023-01-22,5100,Recovered,No,Endocrinology
+10,43,Female,Heart Disease,2023-01-15,2023-01-28,16500,Recovered,No,Cardiology
+11,38,Male,Hypertension,2023-02-01,2023-02-05,1800,Recovered,No,Cardiology
+12,65,Female,Diabetes,2023-02-03,2023-02-10,3900,Recovered,Yes,Endocrinology
+13,50,Male,Asthma,2023-02-05,2023-02-07,1100,Recovered,No,Pulmonology
+14,72,Female,Heart Disease,2023-02-06,2023-02-19,17200,Deceased,No,Cardiology
+15,48,Male,Diabetes,2023-02-08,2023-02-14,3600,Recovered,No,Endocrinology
+16,33,Female,Asthma,2023-02-10,2023-02-12,850,Recovered,No,Pulmonology
+17,60,Male,Hypertension,2023-02-12,2023-02-16,2100,Recovered,No,Cardiology
+18,55,Female,Heart Disease,2023-02-14,2023-02-26,14800,Recovered,Yes,Cardiology
+19,41,Male,Diabetes,2023-02-15,2023-02-20,3300,Recovered,No,Endocrinology
+20,68,Female,Hypertension,2023-02-17,2023-02-21,2600,Recovered,No,Cardiology
